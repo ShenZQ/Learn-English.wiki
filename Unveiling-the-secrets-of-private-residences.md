@@ -24,23 +24,33 @@ Today, Shanghai Daily will introduce you to two classical gardens in the city fo
 >villa--['vɪlə]，"别墅、郊区住宅"的意思  
 
 While much of the West Lake’s architecture has influenced other parts of China and East Asia, Guo’s Villa is described as the most _**outstanding**_ and the most _**influential**_.
->outstanding--   
->influential--  
+>outstanding--"杰出的、显著的"的意思   
+>influential--"有影响的"意思  
 
 The villa was built in the Qing Dynasty (1644-1911) by silk _**merchant**_ Song Duanfu. Later, Guo Shilin from Fenyang, Shanxi Province, bought the garden residence and gave it his family name, Guo.
->merchant--   
+>merchant--用名词时就是"商人、店主"的意思   
 
 Unlike Western gardens that immediately expose a _**fascinating**_ colorful scenery, the beauty of Guo’s Villa takes a little effort to discover. Wandering through the _**intricate compound**_ way feels like opening a _**scroll painting**_ — bit by bit, you discover its charm.
-
+>fascinating--['fæsɪneɪtɪŋ]，"迷人的、使人神魂颠倒的"的意思   
+>intricate compound--intricate['ɪntrɪkət]"复杂的、错综的"意思，compound"复合的、混合的"意思   
+>scroll painting--"画卷"的意思
+   
 Entering the villa, people come to a _**corridor**_ leading to the main hall, and then a _**pavilion**_ with plants and rocks. To the left, there is an open space with various trees and flowers and two small _**arch gates**_ that lead to a wide _**terrace**_ facing the West Lake.
+>corridor--['kɔrɪdɔr],"走廊、过道、通道"的意思   
+>pavilion--[pə'vɪljən],"亭子"的意思   
+>arch gate--"拱形门"的意思   
+>terrace--['terəs],"平台、阳台"的意思，还有"梯田"的意思   
 
 At the another end there is a _**pond**_ in which the color of the sky and the water seem to merge.
+>pond--"池塘"的意思   
 
 Chinese traditional architecture _**aesthetics**_ are largely used.
+>aesthetics--[ɛs'θɛtɪks],"美学"的意思   
 
 Along the corridors, glassless windows are built on the height of your eye, making it possible to look at flowers outside as if they are framed photos on a wall.
 
 The plants and decorations behind the walls are so _**delicately**_ arranged that they are always within your eyesight.
+>delicately--"微妙地、精致地"意思
 
 The wide terrace facing the tranquil West Lake is designed to relax and enjoy the lake as well as the Su Causeway and Leifeng Pagoda in the distance, an example of Chinese architecture’s principal of “view borrowing” as the lake’s view is “borrowed” in the garden.
 
