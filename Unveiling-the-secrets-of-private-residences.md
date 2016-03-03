@@ -52,9 +52,9 @@ Along the corridors, glassless windows are built on the height of your eye, maki
 The plants and decorations behind the walls are so _**delicately**_ arranged that they are always within your eyesight.
 >delicately--"微妙地、精致地"意思
 
-The wide terrace facing the tranquil West Lake is designed to relax and enjoy the lake as well as the Su Causeway and Leifeng Pagoda in the distance, an example of Chinese architecture’s principal of “view borrowing” as the lake’s view is “borrowed” in the garden.
+The wide terrace facing the _**tranquil**_ West Lake is designed to relax and enjoy the lake as well as the _**Su Causeway**_ and Leifeng _**Pagoda**_ in the distance, an example of Chinese architecture’s principal of “_**view borrowing**_” as the lake’s view is “borrowed” in the garden.
 
-At the terrace, one stone table is arranged at the north end so people can watch the _**pagoda**_ in the south, while the other table is set up in south for people to look toward _**causeway**_ in the north.
+At the terrace, one stone table is arranged at the north end so people can watch the pagoda in the south, while the other table is set up in south for people to look toward causeway in the north.
 
 Indeed, “one step one view” is a _**vital**_ method of Chinese architecture. It means that scenery should change as the viewer changes his position. _**Given**_ that _**upper-class**_ women were not allowed to leave their homes in ancient times, they need to live in a place that brought the world to them.
 
@@ -75,21 +75,21 @@ Hu, whose fortune amounted to about half of the country’s _**annual revenue**_
 
 However, the _**interior**_ is _**marvellous**_.
 
-The first room you enter already impresses with two Chinese sedans with intricate carvings and decorations, and pillars made of gingko, a very slow-growing, expensive wood.
+The first room you enter already impresses with two Chinese sedans with intricate _**carvings**_ and decorations, and _**pillars**_ made of _**gingko**_, a very slow-growing, expensive wood.
 
-As with Guo’s Villa, the house doesn’t reveal all its beauty at once. So we suggest you take your time to walk through the house, which was home to Hu’s wife and a total of 12 concubines.
+As with Guo’s Villa, the house doesn’t reveal all its beauty at once. So we suggest you take your time to walk through the house, which was home to Hu’s wife and a total of 12 _**concubines**_.
 
 The house features mosaic glass, Roman column-style barrels, and a garden specifically designed for sunbathing — a habit Hu learned from his Western business partners.
 
-Much of the building is made from precious rosewood. Hu’s favorite concubine was treated better than the rest, and received her own kitchen and dining hall.
+Much of the building is made from _**precious**_ _**rosewood**_. Hu’s favorite concubine was treated better than the rest, and received her own kitchen and dining hall.
 
-Behind the main buildings were rooms for Hu’s 19 children, and behind that lies the mansion’s back garden, a typical Chinese style garden with a pond, artificial rocks and a cave, as well as pavilions and small buildings.
+Behind the main buildings were rooms for Hu’s 19 children, and behind that lies the mansion’s back garden, a typical Chinese style garden with a pond, _**artificial**_ rocks and a cave, as well as pavilions and small buildings.
 
-The paths were designed as a maze.
+The paths were designed as a _**maze**_.
 
-Opposite to rock formations, the highest of the 13 buildings is the main mansion, which makes for an ideal photo backdrop.
+Opposite to rock formations, the highest of the 13 buildings is the main _**mansion**_, which makes for an ideal photo backdrop.
 
-The wood, stone and brick carvings were made by some of the best artisans of the 19th century.
+The wood, stone and brick carvings were made by some of the best _**artisans**_ of the 19th century.
 
 >Address: 18 Yuanbao St   
 >Admission: 20 yuan (US$3.06)
