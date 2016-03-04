@@ -1,8 +1,8 @@
 # Street _**facelift**_ planned for G20 Summit
+2016-03-03Tom Qian HiHangzhou HiHangzhou 
 >facelift--"整容手术"的意思，这里是"翻新"的意思(If you give a place or thing a **facelift**, you do something to make it look better or more attractive. )   
 
 ***  
-2016-03-03Tom Qian HiHangzhou HiHangzhou   
 ![](http://7xrjey.com1.z0.glb.clouddn.com/shenzhiqiang0.jpeg)   
 
 Hangzhou will give three main streets a facelift to present a better image of the city when it hosts the 2016 G20 Summit in September.
@@ -14,6 +14,7 @@ The facelift program unveiled by the _**Hangzhou Urban Management Commission**_ 
 >facade--[fə'sɑd]，"正面、表面、外观"的意思，文中是"外立面"的意思   
 >construction site--"建筑工地"的意思   
 
+![](http://7xrjey.com1.z0.glb.clouddn.com/shenzhiqiang1.jpeg)
 Hangzhou Railway Station will have a vast flower bed with installations to show the theme of summit and the city’s traditional culture. The West Lake will present the beauty of summer and traditional Chinese gardens.
 
 Five downtown districts will show a fusion of cultural heritages and modern lifestyle with red as the main color.
