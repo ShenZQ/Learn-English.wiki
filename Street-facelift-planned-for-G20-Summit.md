@@ -15,6 +15,7 @@ The facelift program unveiled by the _**Hangzhou Urban Management Commission**_ 
 >construction site--"建筑工地"的意思   
 
 ![](http://7xrjey.com1.z0.glb.clouddn.com/shenzhiqiang1.jpeg)
+
 Hangzhou Railway Station will have a vast flower bed with installations to show the theme of summit and the city’s traditional culture. The West Lake will present the beauty of summer and traditional Chinese gardens.
 
 Five downtown districts will show a fusion of cultural heritages and modern lifestyle with red as the main color.
